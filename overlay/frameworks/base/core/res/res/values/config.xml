@@ -422,4 +422,5 @@
 
     <!-- Package responsible for Contextual Search (Circle to Search) -->
     <string name="config_defaultContextualSearchPackageName" translatable="false">com.google.android.googlequicksearchbox</string>
+    <bool name="config_zramWriteback">true</bool>
 </resources>

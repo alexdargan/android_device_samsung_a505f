@@ -21,9 +21,9 @@ DTB_CFG    := $(DEVICE_PATH)/configs/kernel/$(TARGET_SOC).cfg
 
 INSTALLED_DTBIMAGE_TARGET := $(PRODUCT_OUT)/dtb.img
 
-$(INSTALLED_DTBIMAGE_TARGET): $(PRODUCT_OUT)/kernel $(MKDTIMG) $(AVBTOOL)
-	$(hide) echo "Building dtb.img"
-	$(hide) $(MKDTIMG) cfg_create $@ $(DTB_CFG) -d $(DTB_DIR)
+$(INSTALLED_DTBIMAGE_TARGET): $(DEVICE_PATH)/prebuilt/dtb.img $(AVBTOOL)
+	$(hide) echo "Using prebuilt dtb.img"
+	$(hide) cp $(DEVICE_PATH)/prebuilt/dtb.img $@
 	$(hide) $(call assert-max-image-size,$@,$(BOARD_DTBIMAGE_PARTITION_SIZE),raw)
 	$(hide) $(AVBTOOL) add_hash_footer \
 	  --image $@ \

@@ -16,3 +16,4 @@ binder_call(gpsd, servicemanager)
 get_prop(gpsd, bootanim_system_prop);
 
 allow gpsd system_data_file:dir search;
+wakelock_use(gpsd)

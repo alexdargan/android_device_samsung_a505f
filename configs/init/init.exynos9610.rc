@@ -316,6 +316,8 @@ on post-fs-data
 #    chmod 0660 /dev/mst_ctrl
 
 on boot
+    chown system system /dev/stune/top-app/schedtune.boost
+    chmod 0664 /dev/stune/top-app/schedtune.boost
 # SDHMS Slowdown : Cpuset
     mkdir /dev/cpuset/abnormal
     write /dev/cpuset/abnormal/cpus 0-3
@@ -816,6 +818,8 @@ on property:sys.boot_completed=1 && property:ro.boot.fpsensor=gdx
     stop vendor.fps_hal
 
 on property:sys.boot_completed=1
+    chown system system /dev/stune/top-app/schedtune.boost
+    chmod 0664 /dev/stune/top-app/schedtune.boost
     chmod 0755 /sys/kernel/debug/tracing
     chmod 0755 /sys/kernel/tracing
     chmod 0222 /sys/kernel/debug/tracing/trace_marker
