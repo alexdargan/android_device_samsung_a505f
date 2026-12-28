@@ -150,3 +150,5 @@ PRODUCT_CFI_INCLUDE_PATHS += hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_li
 
 ## Inherit from the proprietary configuration
 include vendor/samsung/a505f/BoardConfigVendor.mk
+
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/device_framework_matrix.xml
