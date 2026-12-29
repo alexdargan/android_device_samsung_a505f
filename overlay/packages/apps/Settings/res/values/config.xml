@@ -22,4 +22,5 @@
          have distinct intensity levels -->
     <bool name="config_vibration_supports_multiple_intensities">true</bool>
 
+    <integer name="config_udfpsEnrollProgressBar" translatable="false">130</integer>
 </resources>
