@@ -60,3 +60,4 @@ genfscon sysfs /module/cpuidle/parameters/              u:object_r:sysfs_cpuidle
 genfscon sysfs /devices/virtual/sec/hall_ic                                                                    u:object_r:sysfs_sensors_writable:s0
 genfscon sysfs /devices/virtual/sensors/ssp_sensor/hall_ic
    u:object_r:sysfs_sensors_writable:s0
+genfscon sysfs /devices/platform/11500000.mali/dvfs_min_lock u:object_r:sysfs_gpu:s0
