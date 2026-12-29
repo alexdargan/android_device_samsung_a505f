@@ -1,2 +1,14 @@
 allow hal_fingerprint_default sysfs_lcd_writable:dir search;
 allow hal_fingerprint_default sysfs_lcd_writable:file rw_file_perms;
+
+allow hal_fingerprint_default biometrics_vendor_data_file:dir create_dir_perms;
+
+allow hal_fingerprint_default efs_file:dir search;
+allow hal_fingerprint_default sec_efs_file:dir create_dir_perms;
+allow hal_fingerprint_default sec_efs_file:file create_file_perms;
+
+r_dir_file(hal_fingerprint_default, sysfs_battery);
+allow hal_fingerprint_default sysfs_batteryinfo:dir search;
+allow hal_fingerprint_default sysfs_batteryinfo:file r_file_perms;
+
+allow hal_fingerprint_default sysfs_power_writable:file rw_file_perms;
