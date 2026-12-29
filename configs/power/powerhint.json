@@ -83,7 +83,8 @@
                 "0"
             ],
             "DefaultIndex": 2,
-            "ResetOnInit": true
+            "ResetOnInit": true,
+            "AllowFailure": true
         },
         {
             "Name": "TouchscreenEnable",
