@@ -241,6 +241,7 @@ PRODUCT_PACKAGES += \
 
 # Shims
 PRODUCT_PACKAGES += \
+    libepicoperator \
     libshim_sensorndkbridge \
     libshim_ui
 
