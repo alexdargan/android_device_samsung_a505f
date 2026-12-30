@@ -58,6 +58,7 @@ ro.product_ship=true
 # Set csc support in OMX
 # If not set or set to 0, OMX will only use BT.601 colorspace.
 ro.vendor.cscsupported=1
+debug.stagefright.c2inputsurface=-1
 
 ## SoC
 ro.soc.manufacturer=Samsung
