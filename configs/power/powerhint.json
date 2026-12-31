@@ -113,15 +113,6 @@
                 ""
             ],
             "Type": "Property"
-        },
-        {
-            "Name": "PowerHALRenderingState",
-            "Path": "vendor.powerhal.rendering",
-            "Values": [
-                "EXPENSIVE_RENDERING",
-                ""
-            ],
-            "Type": "Property"
         }
     ],
     "Actions": [
@@ -238,12 +229,6 @@
             "Node": "LPMDisable",
             "Duration": 0,
             "Value": "1"
-        },
-        {
-            "PowerHint": "EXPENSIVE_RENDERING",
-            "Node": "PowerHALRenderingState",
-            "Duration": 0,
-            "Value": "EXPENSIVE_RENDERING"
         },
         {
             "PowerHint": "EXPENSIVE_RENDERING",
