@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MediaCodecs>
+    <Encoders>
+        <MediaCodec name="OMX.Exynos.H263.Encoder" type="video/3gpp" update="true">
+            
+            <Limit name="measured-frame-rate-176x144" range="626-656" /> 
+            
+            <Limit name="measured-frame-rate-352x288" range="295-298" /> 
+            
+            <Limit name="measured-frame-rate-704x576" range="95-96" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.AVC.Encoder" type="video/avc" update="true">
+            
+            <Limit name="measured-frame-rate-320x240" range="482-520" /> 
+            
+            <Limit name="measured-frame-rate-720x480" range="100-220" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="181-190" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="98-99" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.HEVC.Encoder" type="video/hevc" update="true">
+            
+            <Limit name="measured-frame-rate-320x240" range="589-593" /> 
+            
+            <Limit name="measured-frame-rate-720x480" range="291-298" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="100-180" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="94-95" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.MPEG4.Encoder" type="video/mp4v-es" update="true">
+            
+            <Limit name="measured-frame-rate-176x144" range="575-620" /> 
+            
+            <Limit name="measured-frame-rate-352x288" range="222-250" /> 
+            
+            <Limit name="measured-frame-rate-640x480" range="123-124" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.VP8.Encoder" type="video/x-vnd.on2.vp8" update="true">
+            
+            <Limit name="measured-frame-rate-320x180" range="478-488" /> 
+            
+            <Limit name="measured-frame-rate-640x360" range="334-341" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="142-142" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="69-69" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.VP9.Encoder" type="video/x-vnd.on2.vp9" update="true">
+            
+            <Limit name="measured-frame-rate-320x180" range="474-479" /> 
+            
+            <Limit name="measured-frame-rate-640x360" range="192-227" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="95-96" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="84-85" /> 
+        </MediaCodec>
+        </Encoders>
+
+    <Decoders>
+        <MediaCodec name="OMX.Exynos.avc.dec" type="video/avc" update="true">
+            
+            <Limit name="measured-frame-rate-320x240" range="600-1200" /> 
+            
+            <Limit name="measured-frame-rate-720x480" range="400-800" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="450-900" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="280-560" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.h263.dec" type="video/3gpp" update="true">
+            
+            <Limit name="measured-frame-rate-176x144" range="700-1400" /> 
+            
+            <Limit name="measured-frame-rate-352x288" range="400-800" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.hevc.dec" type="video/hevc" update="true">
+            
+            <Limit name="measured-frame-rate-352x288" range="600-1200" /> 
+            
+            <Limit name="measured-frame-rate-640x360" range="500-1000" /> 
+            
+            <Limit name="measured-frame-rate-720x480" range="400-800" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="500-1000" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="350-700" /> 
+            
+            <Limit name="measured-frame-rate-3840x2160" range="100-200" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.mpeg4.dec" type="video/mp4v-es" update="true">
+            
+            <Limit name="measured-frame-rate-176x144" range="450-900" /> 
+            
+            <Limit name="measured-frame-rate-480x360" range="250-500" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.vp8.dec" type="video/x-vnd.on2.vp8" update="true">
+            
+            <Limit name="measured-frame-rate-320x180" range="500-1000" /> 
+            
+            <Limit name="measured-frame-rate-640x360" range="550-1100" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="500-1000" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="250-500" /> 
+        </MediaCodec>
+        <MediaCodec name="OMX.Exynos.vp9.dec" type="video/x-vnd.on2.vp9" update="true">
+            
+            <Limit name="measured-frame-rate-320x180" range="400-800" /> 
+            
+            <Limit name="measured-frame-rate-640x360" range="400-800" /> 
+            
+            <Limit name="measured-frame-rate-1280x720" range="400-800" /> 
+            
+            <Limit name="measured-frame-rate-1920x1080" range="270-540" /> 
+            
+            <Limit name="measured-frame-rate-3840x2160" range="70-140" /> 
+        </MediaCodec>
+        </Decoders>
+</MediaCodecs>
