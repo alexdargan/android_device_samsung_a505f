@@ -22,4 +22,5 @@
 
     <!-- Default for Settings.Global.DEVICE_NAME $1=MODEL-->
     <string name="def_device_name_simple">Galaxy A50</string>
+    <bool name="assisted_gps_enabled">true</bool>
 </resources>
