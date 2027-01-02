@@ -1,3 +1,9 @@
 allow netd sysfs_net_mtu_writable:file rw_file_perms;
 
 allow netd self:capability sys_module;
+dontaudit netd conn_vendor_data_file:dir search;
+dontaudit netd conn_vendor_data_file:file { open write };
+dontaudit netd mnt_vendor_file:dir search;
+allow netd efs_file:dir search;
+allow netd wifi_efs_file:dir search;
+allow netd wifi_efs_file:file r_file_perms;
