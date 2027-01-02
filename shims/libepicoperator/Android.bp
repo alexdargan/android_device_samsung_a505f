@@ -1,11 +1,17 @@
 //
-// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// Copyright (C) 2026 The LineageOS Project
+//
 // SPDX-License-Identifier: Apache-2.0
 //
 
 cc_library_shared {
     name: "libepicoperator",
-    srcs: ["epicoperator.c"],
+    srcs: ["libepicoperator.cpp"],
+    shared_libs: [
+        "libcutils",
+        "libui",
+        "libutils",
+    ],
     compile_multilib: "both",
     vendor: true,
 }
