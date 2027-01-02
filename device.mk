@@ -251,6 +251,17 @@ PRODUCT_PACKAGES += \
   android.hardware.contexthub@1.0.vendor:64 \
   android.hardware.sensors-service.samsung-multihal
 
+PRODUCT_PACKAGES += \
+    android.hardware.gnss@2.1.vendor:64
+
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/gnss/ca.pem:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/ca.pem \
+    $(DEVICE_PATH)/configs/gnss/deleteLogCommands:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/deleteLogCommands \
+    $(DEVICE_PATH)/configs/gnss/gps.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.cfg \
+    $(DEVICE_PATH)/configs/gnss/gps.debug.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.debug.cfg \
+    $(DEVICE_PATH)/prebuilt/gnss/libssx.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libssx.so \
+    $(DEVICE_PATH)/prebuilt/gnss/libcryptx.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcryptx.so
+
 # Shims
 PRODUCT_PACKAGES += \
     libepicoperator \
