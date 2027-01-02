@@ -651,13 +651,13 @@
 	<!-- Input stage volume -->
 	<!-- media input volume -->
 	<path name="gain-media-mic">
-		<ctl name="IN3 Boost Volume" value="37"/>
-		<ctl name="STO1 ADC Capture Volume" value="38"/>
+		<ctl name="IN3 Boost Volume" value="32"/>
+		<ctl name="STO1 ADC Capture Volume" value="34"/>
 	</path>
 
 	<path name="gain-media-2nd-mic">
-		<ctl name="IN4 Boost Volume" value="37"/>
-		<ctl name="STO1 ADC Capture Volume" value="38"/>
+		<ctl name="IN4 Boost Volume" value="32"/>
+		<ctl name="STO1 ADC Capture Volume" value="34"/>
 	</path>
 
 	<path name="gain-media-headset-mic">
@@ -688,9 +688,9 @@
 	</path>
 
 	<path name="gain-camcorder-dualmic">
-		<ctl name="IN3 Boost Volume" value="36"/>
-		<ctl name="IN4 Boost Volume" value="34"/>
-		<ctl name="STO1 ADC Capture Volume" value="37"/>
+		<ctl name="IN3 Boost Volume" value="32"/>
+		<ctl name="IN4 Boost Volume" value="30"/>
+		<ctl name="STO1 ADC Capture Volume" value="34"/>
 	</path>
 
 	<path name="gain-camcorder-headset-mic">
@@ -717,9 +717,9 @@
 	</path>
 
 	<path name="gain-recording-dualmic">
-		<ctl name="IN3 Boost Volume" value="39"/>
-		<ctl name="IN4 Boost Volume" value="39"/>
-		<ctl name="STO1 ADC Capture Volume" value="38"/>
+		<ctl name="IN3 Boost Volume" value="34"/>
+		<ctl name="IN4 Boost Volume" value="34"/>
+		<ctl name="STO1 ADC Capture Volume" value="34"/>
 	</path>
 
 	<path name="gain-recording-headset-mic">
