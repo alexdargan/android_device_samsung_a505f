@@ -85,11 +85,8 @@
         </preprocess>
     -->
 
+    <!-- Disabled to avoid double AEC/NS on top of Samsung HAL VoIP/RecordAlive preprocessing -->
     <preprocess>
-        <stream type="voice_communication">
-            <apply effect="aec"/>
-            <apply effect="ns"/>
-        </stream>
     </preprocess>
 
     <!-- Audio post processor configurations.
