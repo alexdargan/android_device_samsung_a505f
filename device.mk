@@ -308,6 +308,11 @@ PRODUCT_COPY_FILES += \
 # Legacy Gralloc (Gralloc 2.0/2.1 mapper)
 $(call soong_config_set_bool,libui,legacy_gralloc,true)
 
+# BT eSCO + HWUI render_ahead
+PRODUCT_SYSTEM_PROPERTIES += \
+    persist.bluetooth.esco_transport_unit_size=16 \
+    ro.hwui.render_ahead=20
+
 # ION (legacy /dev/ion for 4.14 kernel + vendor blobs)
 $(call soong_config_set_bool,libion,legacy_impl,true)
 PRODUCT_PACKAGES += \
