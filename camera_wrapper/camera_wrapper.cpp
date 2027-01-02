@@ -169,7 +169,7 @@ static int wrapped_configure_streams(const struct camera3_device* dev,
             sam->width = aosp->width;
             sam->height = aosp->height;
             sam->format = aosp->format;
-            sam->usage = aosp->usage;
+            sam->usage = aosp->usage & ~0x10000u;
             sam->max_buffers = aosp->max_buffers;
             sam->priv = aosp->priv;
             sam->data_space = aosp->data_space;
@@ -193,10 +193,12 @@ static int wrapped_configure_streams(const struct camera3_device* dev,
             camera3_stream_t* aosp = stream_list->streams[i];
             auto it = w->aosp_to_samsung.find(aosp);
             if (it != w->aosp_to_samsung.end()) {
-                aosp->usage = it->second->usage;
+                const uint32_t v14_enc = aosp->usage & 0x10000u;
+            aosp->usage = it->second->usage | v14_enc;
                 aosp->max_buffers = it->second->max_buffers;
                 aosp->priv = it->second->priv;
                 aosp->data_space = it->second->data_space;
+            ALOGI("v14 stream %ux%u fmt=0x%x enc=0x%x sam_u=0x%x out_u=0x%x ds=0x%x", (unsigned)aosp->width, (unsigned)aosp->height, (unsigned)aosp->format, (unsigned)v14_enc, (unsigned)it->second->usage, (unsigned)aosp->usage, (unsigned)aosp->data_space);
             }
         }
     }
